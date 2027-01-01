@@ -130,6 +130,11 @@ footer {
   color: var(--muted);
 }
 
+.meta,
+[data-prs] {
+  font-variant-numeric: tabular-nums;
+}
+
 .meta {
   text-align: right;
 }
